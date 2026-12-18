@@ -29,12 +29,13 @@
 
         <nav class="nav">
           <a href="#vision">Vision</a>
+          <a href="#dao">DAO</a>
           <a href="#framework">Framework</a>
           <a href="#strategy">Strategy</a>
           <a href="#contact">Contact</a>
         </nav>
 
-        <button class="nav-cta">Explore Model</button>
+        <button class="nav-cta" type="button">Join the DAO</button>
       </header>
 
       <main>
@@ -52,8 +53,8 @@
             </p>
 
             <div class="hero-actions">
-              <button class="primary-btn">View Strategy</button>
-              <button class="secondary-btn">Read Framework</button>
+              <button class="primary-btn" type="button">Become a member</button>
+              <button class="secondary-btn" type="button">Read Framework</button>
             </div>
 
             <div class="mini-stats">
@@ -110,6 +111,104 @@
               <strong>Steady State</strong>
             </div>
           </div>
+        </section>
+
+        <section class="dao" id="dao">
+          <div class="section-header dao-heading">
+            <span class="eyebrow alt">Community governance · browser demo</span>
+            <h2>Join the conversation.</h2>
+            <p>
+              Sign up, bring forward an idea, and vote on community proposals.
+              This prototype saves its demo data only in this browser; it is not
+              a live DAO or a shared account system.
+            </p>
+          </div>
+
+          <div class="dao-grid">
+            <aside class="membership-panel" aria-labelledby="membership-title">
+              <div class="membership-summary">
+                <span class="panel-label">Community</span>
+                <strong id="member-count">0</strong>
+                <span>local members</span>
+              </div>
+
+              <div id="member-signed-in" class="member-signed-in" hidden>
+                <span class="panel-label">Your membership</span>
+                <strong id="member-name"></strong>
+                <button id="leave-membership" class="text-button" type="button">
+                  Sign out on this device
+                </button>
+              </div>
+
+              <form id="signup-form" class="dao-form">
+                <h3 id="membership-title">Become a member</h3>
+                <p class="form-note">
+                  Your name and email stay in this browser. No password is
+                  collected and no email is sent.
+                </p>
+                <label for="member-name-input">Display name</label>
+                <input
+                  id="member-name-input"
+                  name="name"
+                  type="text"
+                  maxlength="40"
+                  autocomplete="name"
+                  required
+                />
+                <label for="member-email-input">Email address</label>
+                <input
+                  id="member-email-input"
+                  name="email"
+                  type="email"
+                  maxlength="254"
+                  autocomplete="email"
+                  required
+                />
+                <button class="primary-btn" type="submit">Join locally</button>
+              </form>
+
+              <div id="member-roster" class="member-roster" aria-live="polite"></div>
+            </aside>
+
+            <div class="governance-panel">
+              <form id="proposal-form" class="dao-form proposal-form">
+                <h3>Propose an idea</h3>
+                <p class="form-note">Members can submit one idea for the community to consider.</p>
+                <fieldset id="proposal-fields" disabled>
+                  <label for="proposal-title">Proposal title</label>
+                  <input
+                    id="proposal-title"
+                    name="title"
+                    type="text"
+                    maxlength="80"
+                    required
+                  />
+                  <label for="proposal-description">What should the community consider?</label>
+                  <textarea
+                    id="proposal-description"
+                    name="description"
+                    rows="3"
+                    maxlength="500"
+                    required
+                  ></textarea>
+                  <button class="primary-btn" type="submit">Submit proposal</button>
+                </fieldset>
+                <p id="proposal-signup-hint" class="form-note">
+                  Join the community to submit a proposal.
+                </p>
+              </form>
+
+              <div class="proposal-heading">
+                <div>
+                  <span class="panel-label">Open discussion</span>
+                  <h3>Community proposals</h3>
+                </div>
+                <span id="proposal-count" class="proposal-count">0 proposals</span>
+              </div>
+              <div id="proposal-list" class="proposal-list" aria-live="polite"></div>
+            </div>
+          </div>
+          <p id="dao-status" class="dao-status" role="status" aria-live="polite"></p>
         </section>
 
         <section class="metrics" id="framework">

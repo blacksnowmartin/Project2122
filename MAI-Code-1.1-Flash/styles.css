@@ -527,9 +527,281 @@ a {
   text-decoration: none;
 }
 
+.dao {
+  padding: 46px 52px 54px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  scroll-margin-top: 24px;
+}
+
+.dao-heading {
+  max-width: 720px;
+  margin-bottom: 30px;
+}
+
+.dao-heading p,
+.form-note,
+.empty-message {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.dao-heading p {
+  margin-top: 12px;
+}
+
+.dao-grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.78fr) minmax(0, 1.5fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.membership-panel,
+.governance-panel {
+  background: linear-gradient(180deg, rgba(18, 28, 35, 0.8), rgba(11, 17, 23, 0.8));
+  border: 1px solid var(--line-soft);
+  border-radius: 24px;
+  padding: 22px;
+}
+
+.membership-summary,
+.member-signed-in {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding-bottom: 20px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--muted);
+}
+
+.membership-summary strong {
+  color: var(--luxury-ivory);
+  font-size: 2rem;
+  letter-spacing: -0.06em;
+}
+
+.member-signed-in strong {
+  color: var(--text);
+  font-size: 1.15rem;
+}
+
+.panel-label {
+  color: var(--luxury-gold-strong);
+  font-size: 0.7rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.dao-form {
+  display: grid;
+  gap: 10px;
+}
+
+.dao-form h3,
+.proposal-heading h3 {
+  color: var(--text);
+  font-size: 1.2rem;
+  letter-spacing: -0.04em;
+}
+
+.dao-form label {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
+.dao-form input,
+.dao-form textarea {
+  width: 100%;
+  border: 1px solid rgba(217, 179, 107, 0.2);
+  border-radius: 12px;
+  padding: 12px 13px;
+  background: rgba(5, 9, 13, 0.65);
+  color: var(--text);
+  font: inherit;
+}
+
+.dao-form input:focus,
+.dao-form textarea:focus {
+  outline: 2px solid var(--luxury-gold-strong);
+  outline-offset: 2px;
+}
+
+.dao-form textarea {
+  resize: vertical;
+}
+
+.dao-form .primary-btn {
+  justify-self: start;
+  margin-top: 8px;
+}
+
+.form-note {
+  font-size: 0.82rem;
+}
+
+.dao-form fieldset {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  border: 0;
+}
+
+.dao-form fieldset:disabled {
+  opacity: 0.55;
+}
+
+.member-roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.member-roster h4 {
+  flex-basis: 100%;
+  margin-bottom: 3px;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.member-chip {
+  max-width: 100%;
+  overflow: hidden;
+  padding: 7px 10px;
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.77rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--luxury-gold-strong);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.proposal-form {
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.proposal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.proposal-heading h3 {
+  margin-top: 7px;
+}
+
+.proposal-count {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.proposal-list {
+  display: grid;
+  gap: 12px;
+}
+
+.proposal-card {
+  padding: 18px;
+  border: 1px solid var(--line-soft);
+  border-radius: 18px;
+  background: rgba(5, 9, 13, 0.35);
+}
+
+.proposal-card h4 {
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
+.proposal-description,
+.proposal-byline,
+.vote-results {
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.65;
+}
+
+.proposal-description {
+  margin-top: 7px;
+}
+
+.proposal-byline {
+  margin-top: 8px;
+  font-size: 0.75rem;
+}
+
+.vote-results {
+  margin-top: 12px;
+}
+
+.vote-results strong {
+  color: var(--text);
+}
+
+.vote-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.vote-button {
+  padding: 8px 13px;
+  border: 1px solid rgba(217, 179, 107, 0.25);
+  border-radius: 999px;
+  background: rgba(217, 179, 107, 0.07);
+  color: var(--luxury-ivory);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.vote-button:hover,
+.text-button:hover {
+  color: var(--luxury-gold-strong);
+}
+
+.vote-confirmation {
+  margin-top: 10px;
+  color: var(--luxury-gold-strong);
+  font-size: 0.82rem;
+}
+
+.dao-status {
+  min-height: 1.5em;
+  margin-top: 14px;
+  color: var(--luxury-gold-strong);
+  font-size: 0.84rem;
+}
+
+.dao-status.is-error {
+  color: #ffb6a8;
+}
+
+[hidden] {
+  display: none !important;
+}
+
 @media (max-width: 960px) {
   .hero,
-  .insight-panel {
+  .insight-panel,
+  .dao-grid {
     grid-template-columns: 1fr;
   }
 
@@ -551,6 +823,7 @@ a {
 
   .topbar,
   .hero,
+  .dao,
   .metrics,
   .roadmap,
   .insight-panel,
